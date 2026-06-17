@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+}    
+
+h1{
+    text-transform: uppercase;
+}
+.poster{
+    text-align: center;
+    color: white;
+    font-family:"Libre Baskerville", sans-serif;
+}
+.son-image{
+    width: 500px;
+    margin-top: 100px;
+    border: 3px solid white;
+    padding: 10px;
+}
